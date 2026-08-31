@@ -1,3 +1,5 @@
+
+
 # standard-monorepo
 
 [![oclif](https://img.shields.io/badge/cli-oclif-brightgreen.svg)](https://oclif.io)
@@ -22,7 +24,7 @@ standard-monorepo should be all you need to run a js monorepo effectively, no ne
 # Roadmap v1
 
 - [x] [Conventional commits](https://www.conventionalcommits.org/)
-      Also supports a "--scope" flag and validates against a JIRA ticket number
+      Also supports a "--scope" flag and validates against a JIRA ticket number; the description after the colon must be lower-case
   - [x] Lint (Similar to [commitlint](https://github.com/conventional-changelog/commitlint), without the configuration)
     ```sh-session
     $ standard-monorepo commit "feat: did things"
